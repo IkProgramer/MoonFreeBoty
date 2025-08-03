@@ -1,0 +1,47 @@
+🎮 Witaj na repozytorium z botami do Discorda! 🤖
+Cześć! 👋
+W tym miejscu będę regularnie udostępniać różnorodne boty Discord, które można wykorzystać na własnych serwerach – zarówno w celach weryfikacyjnych, jak i rozrywkowych, moderacyjnych, a także narzędziowych. Znajdziesz tu zarówno proste, jak i bardziej zaawansowane projekty – gotowe do użycia lub modyfikacji.
+
+🧩 Co tu znajdziesz?
+🔹 Boty do weryfikacji użytkowników – idealne do zabezpieczenia serwera przed botami i spamem.
+🔹 Boty administracyjne – pomocne w zarządzaniu społecznością, z komendami typu !ban, !mute, !warn, itp.
+🔹 Boty rozrywkowe – quizy, systemy rankingowe, zabawy tekstowe, reakcje emoji i więcej.
+🔹 Boty z systemami ticketów – do zgłaszania problemów lub kontaktu z administracją.
+🔹 Boty z panelami powitalnymi – automatyczne wiadomości powitalne, przypisywanie ról itd.
+🔹 ...i wiele innych! Każdy bot będzie opisany w swoim folderze lub pliku z instrukcją.
+
+📁 Struktura repozytorium
+Każdy bot znajduje się w osobnym folderze z nazwą wskazującą na jego zastosowanie.
+Wewnątrz każdego folderu znajdziesz:
+
+kod źródłowy (main.py, index.js lub inne pliki),
+
+plik README.md z opisem funkcji i konfiguracji,
+
+instrukcję uruchomienia bota (zależności, tokeny, itp.).
+
+⚙️ Jak korzystać?
+Wybierz bota, który Cię interesuje.
+
+Przeczytaj instrukcję w dołączonym README.
+
+Skonfiguruj token Discorda i inne potrzebne dane.
+
+Odpal bota lokalnie lub na hostingu (np. Replit, Heroku, VPS).
+
+Gotowe! 🎉
+
+📢 Uwaga!
+Boty mogą wymagać dodatkowych bibliotek lub uprawnień na serwerze – zawsze czytaj instrukcje w folderze danego projektu. Niektóre skrypty mogą być dostosowane do konkretnych zastosowań – feel free to modify! 💻
+
+🧠 W planach:
+dodanie systemu logowania aktywności użytkowników,
+
+integracje z bazami danych (np. MongoDB, PostgreSQL),
+
+nowe komendy do istniejących botów,
+
+wersje w językach TypeScript i Python.
+
+Masz pomysł na własnego bota? Chcesz się zainspirować?
+To repozytorium powstało właśnie dla Ciebie – śmiało korzystaj, rozwijaj i twórz własne modyfikacje!
